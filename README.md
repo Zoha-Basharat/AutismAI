@@ -90,11 +90,17 @@ The analysis includes:
 
 ## Project Structure
 
-```text
 AutismAI/
 │
+├── .gitignore
+├── README.md
+├── requirements.txt
+│
 ├── data/
-│   └── Autism-Adult-Data_Cleaned.csv
+│   ├── Autism-Adult-Data_Cleaned.csv
+│   └── raw/
+│       ├── Autism-Adult-Data.arff
+│       └── Autism-Screening-Adult-Data Description.docx
 │
 ├── notebooks/
 │   ├── 01_data_inspection.ipynb
@@ -105,14 +111,10 @@ AutismAI/
 │   ├── statistical_report.md
 │   └── [Analysis outputs and figures]
 │
-├── src/
-│   ├── preprocessing.py
-│   ├── evaluation.py
-│   └── clustering.py
-│
-├── requirements.txt
-└── README.md
-```
+└── src/
+    ├── clustering.py
+    ├── evaluation.py
+    └── preprocessing.py
 
 ## Installation
 
@@ -174,9 +176,9 @@ Reusable preprocessing, evaluation, and clustering modules have been created and
 
 Project documentation and final validation are in progress.
 
-## Dataset Attribution
+## Dataset Source and Attribution
 
-This project uses the **Autism Screening Adult** dataset provided by the UCI Machine Learning Repository.
+This project uses the Autism Screening Adult dataset from the UCI Machine Learning Repository.
 
 **Original citation:**
 
@@ -184,4 +186,6 @@ Thabtah, F. (2017). *Autism Screening Adult* [Dataset]. UCI Machine Learning Rep
 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-The dataset was used for academic and research purposes. Data preprocessing and analysis were conducted as part of the AutismAI project.
+The dataset was used for academic and research purposes. Data cleaning, preprocessing, statistical analysis, and machine learning were conducted as part of the AutismAI project.
+
+**Original dataset:** https://archive.ics.uci.edu/dataset/426/autism+screening+adult
