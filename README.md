@@ -173,3 +173,15 @@ Statistical analysis and machine-learning model evaluation have been completed.
 Reusable preprocessing, evaluation, and clustering modules have been created and tested.
 
 Project documentation and final validation are in progress.
+
+## Dataset Attribution
+
+This project uses the **Autism Screening Adult** dataset provided by the UCI Machine Learning Repository.
+
+**Original citation:**
+
+Thabtah, F. (2017). *Autism Screening Adult* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F019
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+The dataset was used for academic and research purposes. Data preprocessing and analysis were conducted as part of the AutismAI project.
