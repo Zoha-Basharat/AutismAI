@@ -1,0 +1,5 @@
+diagnostic,method,result,interpretation
+Model convergence,Maximum likelihood estimation,Converged,The logistic regression model successfully converged
+Multicollinearity,Variance Inflation Factor (VIF),"Age = 1.039; Gender = 1.009; Family PDD = 1.047",No evidence of problematic multicollinearity
+Linearity of age in the logit,Box-Tidwell test,"Age × ln(age): p = 0.770",No statistically significant evidence of departure from linearity
+Robust standard errors,HC3 heteroscedasticity-consistent covariance estimator,Applied,Confidence intervals and p-values calculated using HC3 robust standard errors

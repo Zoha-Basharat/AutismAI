@@ -1,0 +1,5 @@
+,Mean ROC-AUC,SD ROC-AUC,Pooled OOF ROC-AUC,Accuracy,Precision,Recall,F1-score,Most Frequent Configuration,Configuration Frequency
+Logistic Regression,0.5976324733824734,0.052603724496986075,0.5653371961313932,0.6705710102489019,0.3185840707964602,0.1956521739130435,0.24242424242424243,"[('classifier__C', 100), ('classifier__class_weight', None)]",2/5
+Random Forest,0.526283306033306,0.030902396589384214,0.5245109784786965,0.6749633967789166,0.30612244897959184,0.16304347826086957,0.2127659574468085,"[('classifier__class_weight', None), ('classifier__max_depth', 5), ('classifier__min_samples_leaf', 5), ('classifier__n_estimators', 300)]",4/5
+Support Vector Machine,0.5632842615342616,0.0412246610063033,0.5540537596932996,0.7320644216691069,0.6666666666666666,0.010869565217391304,0.0213903743315508,"[('classifier__C', 0.1), ('classifier__class_weight', 'balanced'), ('classifier__kernel', 'linear')]",2/5
+Gradient Boosting,0.5921203931203931,0.03754976981098361,0.5783033458220789,0.7306002928257687,0.5,0.021739130434782608,0.041666666666666664,"[('classifier__learning_rate', 0.01), ('classifier__max_depth', 1), ('classifier__n_estimators', 200)]",2/5

@@ -1,0 +1,7 @@
+Metric,Value
+Apparent ROC-AUC,0.6240197786878104
+Cross-validated ROC-AUC (mean),0.6137351214851214
+Cross-validated ROC-AUC (SD),0.05953741355981971
+Apparent Brier score,0.1877535454452076
+Cross-validated Brier score (mean),0.19033494213948923
+Cross-validated Brier score (SD),0.00857102946202804

@@ -1,0 +1,7 @@
+variable,source_name,definition,data_type,coding,role_in_model,notes
+Class/ASD,Class/ASD,Original ASD screening classification,Categorical,"NO; YES",Source outcome,"Screening classification, not a clinical diagnosis"
+ASD_positive,Derived from Class/ASD,Binary outcome indicating positive ASD screening,Binary,"0 = NO; 1 = YES",Dependent variable,"Created by recoding Class/ASD"
+age,age,Participant age in years,Continuous numeric,"Years; restricted to 18–100",Independent variable,"21 records excluded because age was below 18, above 100, or missing"
+gender,gender,Participant gender,Categorical,"f = Female; m = Male",Independent variable,"Female is the reference category in the regression model"
+austim,austim,Whether any immediate family member has a PDD,Categorical,"no = No; yes = Yes",Independent variable,"Original codebook definition; PDD means pervasive developmental disorder"
+contry_of_res,contry_of_res,Participant country of residence,Categorical,"Country names",Initially selected variable,"Not included in the final multivariable regression model"

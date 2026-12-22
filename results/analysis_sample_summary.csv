@@ -1,0 +1,7 @@
+stage,number_of_records,description
+Original dataset,704,All records in the cleaned dataset
+Age eligible,683,Participants aged 18–100 with non-missing age
+Excluded,21,18 records below age 18; 1 record above age 100; 2 records with missing age
+Final regression sample,683,Records included in the multivariable logistic regression analysis
+ASD screening negative,499,Participants classified as NO
+ASD screening positive,184,Participants classified as YES

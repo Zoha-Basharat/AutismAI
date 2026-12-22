@@ -1,0 +1,5 @@
+Model,True Negative,False Positive,False Negative,True Positive
+Logistic Regression,488,11,172,12
+Random Forest,451,48,154,30
+Support Vector Machine,497,2,183,1
+Gradient Boosting,466,33,169,15

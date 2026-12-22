@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,True Negative,False Positive,False Negative,True Positive
+Majority-Class Baseline,0.7306002928257687,0.0,0.0,0.0,499,0,184,0
