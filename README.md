@@ -88,33 +88,32 @@ The analysis includes:
 - Majority-class baseline comparison
 - Permutation feature importance
 
+
 ## Project Structure
 
+```text
 AutismAI/
-│
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-│
 ├── data/
 │   ├── Autism-Adult-Data_Cleaned.csv
 │   └── raw/
 │       ├── Autism-Adult-Data.arff
 │       └── Autism-Screening-Adult-Data Description.docx
-│
 ├── notebooks/
 │   ├── 01_data_inspection.ipynb
 │   ├── 02_multivariable_logistic_regression.ipynb
 │   └── 03_machine_learning_model_comparison.ipynb
-│
 ├── results/
 │   ├── statistical_report.md
 │   └── [Analysis outputs and figures]
-│
 └── src/
     ├── clustering.py
     ├── evaluation.py
     └── preprocessing.py
+```
+
 
 ## Installation
 
